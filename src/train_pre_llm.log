@@ -1,0 +1,278 @@
+nohup: ignoring input
+
+libgomp: Invalid value for environment variable OMP_NUM_THREADS
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_processes` was set to a value of `1`
+	`--num_machines` was set to a value of `1`
+	`--mixed_precision` was set to a value of `'no'`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+
+libgomp: Invalid value for environment variable OMP_NUM_THREADS
+2026-05-07 20:05:06.318 | INFO     | __main__:<module>:91 - {'seed': 42, 'output_dir': '/root/autodl-tmp/UniCRS-main/pre_trained_prompt_qwen', 'debug': False, 'dataset': 'redial', 'num_workers': 0, 'max_length': 200, 'prompt_max_length': 200, 'entity_max_length': 32, 'tokenizer': '/root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct', 'text_tokenizer': 'roberta-base', 'model': '/root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct', 'text_encoder': 'roberta-base', 'num_bases': 8, 'num_train_epochs': 5, 'max_train_steps': None, 'per_device_train_batch_size': 8, 'per_device_eval_batch_size': 8, 'gradient_accumulation_steps': 8, 'learning_rate': 0.0005, 'weight_decay': 0.01, 'max_grad_norm': None, 'num_warmup_steps': 1389, 'fp16': False, 'use_wandb': False, 'entity': None, 'project': None, 'name': None, 'log_all': False}
+2026-05-07 20:05:06.318 | INFO     | __main__:<module>:92 - Distributed environment: NO
+Num processes: 1
+Process index: 0
+Local process index: 0
+Device: cuda
+
+Mixed precision type: no
+
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] loading configuration file /root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct/config.json
+[transformers] Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "transformers_version": "5.8.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 152064
+}
+
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] loading configuration file /root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct/config.json
+[transformers] Model config Qwen2Config {
+  "architectures": [
+    "Qwen2ForCausalLM"
+  ],
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 32768,
+  "max_window_layers": 28,
+  "model_type": "qwen2",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "pad_token_id": null,
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000.0,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "tie_word_embeddings": false,
+  "transformers_version": "5.8.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 152064
+}
+
+
+libgomp: Invalid value for environment variable OMP_NUM_THREADS
+[transformers] The device_map was not initialized. Setting device_map to {'': 0}. If you want to use the model for inference, please set device_map ='auto' 
+[transformers] loading weights file /root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct/model.safetensors.index.json
+[transformers] Will use dtype=torch.bfloat16 as defined in model's config object
+[transformers] Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "output_attentions": false,
+  "output_hidden_states": false,
+  "use_cache": true
+}
+
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<02:02,  2.76it/s]Loading weights:   1%|          | 2/339 [00:00<01:55,  2.92it/s]Loading weights:   1%|          | 4/339 [00:00<00:54,  6.15it/s]Loading weights:   4%|▎         | 12/339 [00:00<00:14, 21.99it/s]Loading weights:   5%|▌         | 18/339 [00:01<00:11, 28.99it/s]Loading weights:   9%|▊         | 29/339 [00:01<00:06, 47.22it/s]Loading weights:  12%|█▏        | 40/339 [00:01<00:04, 61.10it/s]Loading weights:  14%|█▍        | 48/339 [00:01<00:04, 65.07it/s]Loading weights:  17%|█▋        | 56/339 [00:01<00:04, 61.96it/s]Loading weights:  19%|█▉        | 65/339 [00:01<00:04, 67.53it/s]Loading weights:  22%|██▏       | 76/339 [00:01<00:03, 77.01it/s]Loading weights:  25%|██▌       | 85/339 [00:01<00:03, 79.53it/s]Loading weights:  28%|██▊       | 94/339 [00:01<00:03, 69.52it/s]Loading weights:  30%|███       | 102/339 [00:02<00:03, 65.41it/s]Loading weights:  33%|███▎      | 113/339 [00:02<00:03, 74.93it/s]Loading weights:  37%|███▋      | 124/339 [00:02<00:02, 82.18it/s]Loading weights:  39%|███▉      | 133/339 [00:02<00:02, 83.08it/s]Loading weights:  42%|████▏     | 142/339 [00:02<00:02, 75.49it/s]Loading weights:  44%|████▍     | 150/339 [00:02<00:02, 71.10it/s]Loading weights:  47%|████▋     | 161/339 [00:02<00:02, 80.78it/s]Loading weights:  51%|█████     | 173/339 [00:02<00:02, 82.86it/s]Loading weights:  54%|█████▍    | 184/339 [00:03<00:01, 89.71it/s]Loading weights:  58%|█████▊    | 196/339 [00:03<00:01, 88.88it/s]Loading weights:  61%|██████▏   | 208/339 [00:03<00:01, 88.01it/s]Loading weights:  64%|██████▍   | 218/339 [00:03<00:01, 90.73it/s]Loading weights:  67%|██████▋   | 228/339 [00:03<00:01, 77.57it/s]Loading weights:  70%|██████▉   | 237/339 [00:03<00:01, 75.65it/s]Loading weights:  72%|███████▏  | 245/339 [00:03<00:01, 76.62it/s]Loading weights:  76%|███████▌  | 256/339 [00:03<00:00, 83.59it/s]Loading weights:  78%|███████▊  | 265/339 [00:04<00:00, 84.02it/s]Loading weights:  81%|████████  | 274/339 [00:04<00:00, 78.32it/s]Loading weights:  83%|████████▎ | 283/339 [00:04<00:00, 71.91it/s]Loading weights:  86%|████████▋ | 293/339 [00:04<00:00, 77.75it/s]Loading weights:  90%|████████▉ | 304/339 [00:04<00:00, 84.14it/s]Loading weights:  92%|█████████▏| 313/339 [00:04<00:00, 84.36it/s]Loading weights:  95%|█████████▍| 322/339 [00:04<00:00, 77.93it/s]Loading weights:  97%|█████████▋| 330/339 [00:04<00:00, 71.78it/s]Loading weights: 100%|██████████| 339/339 [00:04<00:00, 68.30it/s]
+[transformers] loading configuration file /root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct/generation_config.json
+[transformers] Generate config GenerationConfig {
+  "bos_token_id": 151643,
+  "do_sample": true,
+  "eos_token_id": [
+    151645,
+    151643
+  ],
+  "pad_token_id": 151643,
+  "repetition_penalty": 1.05,
+  "temperature": 0.7,
+  "top_k": 20,
+  "top_p": 0.8
+}
+
+[transformers] Could not locate the custom_generate/generate.py inside /root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct.
+[transformers] You are resizing the embedding layer without providing a `pad_to_multiple_of` parameter. This means that the new embedding dimension will be 151666. This might induce some performance reduction as *Tensor Cores* will not be available. For more details about this, or help on choosing the correct value for resizing, refer to this guide: https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html#requirements-tc
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--roberta-base/snapshots/e2da8e2f811d1448a5b465c236feacd80ffbac7b/config.json
+[transformers] Model config RobertaConfig {
+  "add_cross_attention": false,
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "is_decoder": false,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.8.0",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] Offline mode: forcing local_files_only=True
+[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--roberta-base/snapshots/e2da8e2f811d1448a5b465c236feacd80ffbac7b/config.json
+[transformers] Model config RobertaConfig {
+  "add_cross_attention": false,
+  "architectures": [
+    "RobertaForMaskedLM"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "bos_token_id": 0,
+  "classifier_dropout": null,
+  "eos_token_id": 2,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 768,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "is_decoder": false,
+  "layer_norm_eps": 1e-05,
+  "max_position_embeddings": 514,
+  "model_type": "roberta",
+  "num_attention_heads": 12,
+  "num_hidden_layers": 12,
+  "pad_token_id": 1,
+  "tie_word_embeddings": true,
+  "transformers_version": "5.8.0",
+  "type_vocab_size": 1,
+  "use_cache": true,
+  "vocab_size": 50265
+}
+
+[transformers] loading weights file model.safetensors from cache at /root/.cache/huggingface/hub/models--roberta-base/snapshots/e2da8e2f811d1448a5b465c236feacd80ffbac7b/model.safetensors
+[transformers] Since the `dtype` attribute can't be found in model's config object, will use dtype=torch.float32 as derived from model's weights
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8923.09it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: roberta-base
+Key                       | Status     | 
+--------------------------+------------+-
+lm_head.layer_norm.weight | UNEXPECTED | 
+lm_head.dense.weight      | UNEXPECTED | 
+lm_head.layer_norm.bias   | UNEXPECTED | 
+lm_head.dense.bias        | UNEXPECTED | 
+lm_head.bias              | UNEXPECTED | 
+pooler.dense.weight       | MISSING    | 
+pooler.dense.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[transformers] You are resizing the embedding layer without providing a `pad_to_multiple_of` parameter. This means that the new embedding dimension will be 50266. This might induce some performance reduction as *Tensor Cores* will not be available. For more details about this, or help on choosing the correct value for resizing, refer to this guide: https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html#requirements-tc
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+  0%|          | 0/56355 [00:00<?, ?it/s]  1%|          | 342/56355 [00:00<00:16, 3414.49it/s][transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (538 > 512). Running this sequence through the model will result in indexing errors
+  1%|▏         | 751/56355 [00:00<00:14, 3809.33it/s]  2%|▏         | 1161/56355 [00:00<00:14, 3941.19it/s]  3%|▎         | 1556/56355 [00:00<00:13, 3933.17it/s]  3%|▎         | 1966/56355 [00:00<00:13, 3982.58it/s]  4%|▍         | 2365/56355 [00:00<00:13, 3863.33it/s]  5%|▍         | 2761/56355 [00:00<00:13, 3894.07it/s]  6%|▌         | 3151/56355 [00:00<00:13, 3857.10it/s]  6%|▋         | 3538/56355 [00:00<00:13, 3823.79it/s]  7%|▋         | 3970/56355 [00:01<00:13, 3968.89it/s]  8%|▊         | 4381/56355 [00:01<00:12, 4003.50it/s]  8%|▊         | 4782/56355 [00:01<00:13, 3904.39it/s]  9%|▉         | 5174/56355 [00:01<00:13, 3832.33it/s] 10%|▉         | 5617/56355 [00:01<00:12, 3999.11it/s] 11%|█         | 6034/56355 [00:01<00:12, 4047.38it/s] 11%|█▏        | 6440/56355 [00:01<00:12, 3999.93it/s] 12%|█▏        | 6844/56355 [00:01<00:12, 4008.13it/s] 13%|█▎        | 7305/56355 [00:01<00:11, 4183.92it/s] 14%|█▎        | 7724/56355 [00:01<00:11, 4079.89it/s] 14%|█▍        | 8133/56355 [00:02<00:11, 4036.92it/s] 15%|█▌        | 8538/56355 [00:02<00:11, 3992.28it/s] 16%|█▌        | 8994/56355 [00:02<00:11, 4153.71it/s] 17%|█▋        | 9425/56355 [00:02<00:11, 4191.79it/s] 18%|█▊        | 9867/56355 [00:02<00:10, 4254.52it/s] 18%|█▊        | 10307/56355 [00:02<00:10, 4297.52it/s] 19%|█▉        | 10738/56355 [00:02<00:11, 3997.53it/s] 20%|█▉        | 11185/56355 [00:02<00:10, 4126.37it/s] 21%|██        | 11669/56355 [00:02<00:10, 4329.99it/s] 21%|██▏       | 12106/56355 [00:02<00:10, 4196.53it/s] 22%|██▏       | 12529/56355 [00:03<00:10, 4164.09it/s] 23%|██▎       | 12948/56355 [00:03<00:10, 4162.05it/s] 24%|██▎       | 13366/56355 [00:03<00:10, 4026.62it/s] 25%|██▍       | 13840/56355 [00:03<00:10, 4226.28it/s] 25%|██▌       | 14265/56355 [00:03<00:10, 4205.29it/s] 26%|██▌       | 14687/56355 [00:03<00:10, 4087.74it/s] 27%|██▋       | 15098/56355 [00:03<00:10, 3959.48it/s] 28%|██▊       | 15545/56355 [00:03<00:09, 4098.33it/s] 28%|██▊       | 15957/56355 [00:03<00:09, 4058.84it/s] 29%|██▉       | 16365/56355 [00:04<00:09, 4030.59it/s] 30%|██▉       | 16769/56355 [00:04<00:10, 3916.44it/s] 30%|███       | 17175/56355 [00:04<00:09, 3953.94it/s] 31%|███       | 17572/56355 [00:04<00:09, 3922.77it/s] 32%|███▏      | 18007/56355 [00:04<00:09, 4046.91it/s] 33%|███▎      | 18413/56355 [00:04<00:09, 4036.25it/s] 33%|███▎      | 18844/56355 [00:04<00:09, 4109.84it/s] 34%|███▍      | 19284/56355 [00:04<00:08, 4192.58it/s] 35%|███▍      | 19704/56355 [00:04<00:08, 4132.76it/s] 36%|███▌      | 20170/56355 [00:04<00:08, 4282.62it/s] 37%|███▋      | 20599/56355 [00:05<00:08, 4172.80it/s] 37%|███▋      | 21044/56355 [00:05<00:08, 4248.47it/s] 38%|███▊      | 21484/56355 [00:05<00:08, 4288.73it/s] 39%|███▉      | 21914/56355 [00:05<00:08, 4161.06it/s] 40%|███▉      | 22341/56355 [00:05<00:08, 4190.58it/s] 40%|████      | 22790/56355 [00:05<00:07, 4274.93it/s] 41%|████      | 23219/56355 [00:05<00:07, 4217.65it/s] 42%|████▏     | 23642/56355 [00:05<00:07, 4134.43it/s] 43%|████▎     | 24057/56355 [00:05<00:07, 4065.89it/s] 43%|████▎     | 24476/56355 [00:06<00:07, 4095.72it/s] 44%|████▍     | 24904/56355 [00:06<00:07, 4146.96it/s] 45%|████▍     | 25320/56355 [00:06<00:07, 4034.50it/s] 46%|████▌     | 25725/56355 [00:06<00:07, 3846.70it/s] 46%|████▋     | 26112/56355 [00:06<00:08, 3757.70it/s] 47%|████▋     | 26516/56355 [00:06<00:07, 3836.09it/s] 48%|████▊     | 26942/56355 [00:06<00:07, 3951.01it/s] 49%|████▊     | 27349/56355 [00:06<00:07, 3981.49it/s] 49%|████▉     | 27749/56355 [00:06<00:07, 3970.88it/s] 50%|████▉     | 28147/56355 [00:06<00:07, 3916.35it/s] 51%|█████     | 28551/56355 [00:07<00:07, 3949.03it/s] 51%|█████▏    | 28966/56355 [00:07<00:06, 4007.83it/s] 52%|█████▏    | 29368/56355 [00:07<00:07, 3797.47it/s] 53%|█████▎    | 29791/56355 [00:07<00:06, 3920.70it/s] 54%|█████▎    | 30186/56355 [00:07<00:06, 3921.89it/s] 54%|█████▍    | 30615/56355 [00:07<00:06, 4022.12it/s] 55%|█████▌    | 31032/56355 [00:07<00:06, 4061.87it/s] 56%|█████▌    | 31440/56355 [00:07<00:06, 3900.19it/s] 56%|█████▋    | 31832/56355 [00:07<00:06, 3901.86it/s] 57%|█████▋    | 32242/56355 [00:07<00:06, 3951.55it/s] 58%|█████▊    | 32639/56355 [00:08<00:06, 3811.43it/s] 59%|█████▊    | 33022/56355 [00:08<00:06, 3816.43it/s] 59%|█████▉    | 33420/56355 [00:08<00:05, 3862.40it/s] 60%|██████    | 33815/56355 [00:08<00:05, 3885.33it/s] 61%|██████    | 34220/56355 [00:08<00:05, 3932.53it/s] 61%|██████▏   | 34614/56355 [00:08<00:05, 3922.07it/s] 62%|██████▏   | 35019/56355 [00:08<00:05, 3954.25it/s] 63%|██████▎   | 35415/56355 [00:08<00:05, 3792.55it/s] 64%|██████▎   | 35796/56355 [00:09<00:09, 2143.50it/s] 64%|██████▍   | 36194/56355 [00:09<00:08, 2485.38it/s] 65%|██████▍   | 36543/56355 [00:09<00:07, 2698.01it/s] 66%|██████▌   | 36981/56355 [00:09<00:06, 3088.61it/s] 66%|██████▋   | 37384/56355 [00:09<00:05, 3321.74it/s] 67%|██████▋   | 37780/56355 [00:09<00:05, 3488.76it/s] 68%|██████▊   | 38182/56355 [00:09<00:05, 3627.68it/s] 68%|██████▊   | 38570/56355 [00:09<00:04, 3661.15it/s] 69%|██████▉   | 38959/56355 [00:09<00:04, 3717.62it/s] 70%|██████▉   | 39409/56355 [00:10<00:04, 3940.40it/s] 71%|███████   | 39813/56355 [00:10<00:04, 3865.14it/s] 71%|███████▏  | 40207/56355 [00:10<00:04, 3745.02it/s] 72%|███████▏  | 40587/56355 [00:10<00:04, 3712.84it/s] 73%|███████▎  | 40962/56355 [00:10<00:04, 3712.65it/s] 73%|███████▎  | 41356/56355 [00:10<00:03, 3778.37it/s] 74%|███████▍  | 41744/56355 [00:10<00:03, 3803.66it/s] 75%|███████▍  | 42154/56355 [00:10<00:03, 3890.45it/s] 76%|███████▌  | 42557/56355 [00:10<00:03, 3929.03it/s] 76%|███████▌  | 42951/56355 [00:11<00:03, 3928.59it/s] 77%|███████▋  | 43345/56355 [00:11<00:03, 3871.52it/s] 78%|███████▊  | 43733/56355 [00:11<00:03, 3745.50it/s] 78%|███████▊  | 44155/56355 [00:11<00:03, 3878.70it/s] 79%|███████▉  | 44545/56355 [00:11<00:03, 3788.82it/s] 80%|███████▉  | 44926/56355 [00:11<00:03, 3779.54it/s] 80%|████████  | 45312/56355 [00:11<00:02, 3799.96it/s] 81%|████████  | 45728/56355 [00:11<00:02, 3898.19it/s] 82%|████████▏ | 46124/56355 [00:11<00:02, 3916.41it/s] 83%|████████▎ | 46517/56355 [00:11<00:02, 3813.24it/s] 83%|████████▎ | 46903/56355 [00:12<00:02, 3823.59it/s] 84%|████████▍ | 47292/56355 [00:12<00:02, 3841.03it/s] 85%|████████▍ | 47677/56355 [00:12<00:02, 3671.02it/s] 85%|████████▌ | 48093/56355 [00:12<00:02, 3809.30it/s] 86%|████████▌ | 48476/56355 [00:12<00:02, 3770.91it/s] 87%|████████▋ | 48884/56355 [00:12<00:01, 3860.07it/s] 87%|████████▋ | 49286/56355 [00:12<00:01, 3903.08it/s] 88%|████████▊ | 49678/56355 [00:12<00:01, 3788.81it/s] 89%|████████▉ | 50059/56355 [00:12<00:01, 3674.02it/s] 89%|████████▉ | 50428/56355 [00:13<00:01, 3574.97it/s] 90%|█████████ | 50787/56355 [00:13<00:01, 3479.03it/s] 91%|█████████ | 51136/56355 [00:13<00:01, 3418.99it/s] 91%|█████████▏| 51521/56355 [00:13<00:01, 3541.33it/s] 92%|█████████▏| 51901/56355 [00:13<00:01, 3610.04it/s] 93%|█████████▎| 52303/56355 [00:13<00:01, 3723.20it/s] 94%|█████████▎| 52698/56355 [00:13<00:00, 3777.11it/s] 94%|█████████▍| 53092/56355 [00:13<00:00, 3823.04it/s] 95%|█████████▍| 53484/56355 [00:13<00:00, 3848.64it/s] 96%|█████████▌| 53870/56355 [00:13<00:00, 3797.62it/s] 96%|█████████▋| 54251/56355 [00:14<00:00, 3550.02it/s] 97%|█████████▋| 54610/56355 [00:14<00:00, 3545.63it/s] 98%|█████████▊| 54969/56355 [00:14<00:00, 3550.34it/s] 98%|█████████▊| 55326/56355 [00:14<00:00, 3502.95it/s] 99%|█████████▉| 55704/56355 [00:14<00:00, 3582.01it/s]100%|█████████▉| 56118/56355 [00:14<00:00, 3745.16it/s]100%|██████████| 56355/56355 [00:14<00:00, 3854.01it/s]
+  0%|          | 0/6253 [00:00<?, ?it/s]  6%|▌         | 358/6253 [00:00<00:01, 3579.88it/s] 12%|█▏        | 758/6253 [00:00<00:01, 3815.04it/s] 19%|█▊        | 1159/6253 [00:00<00:01, 3899.44it/s] 25%|██▍       | 1549/6253 [00:00<00:01, 3871.73it/s] 31%|███       | 1937/6253 [00:00<00:01, 3723.94it/s] 37%|███▋      | 2311/6253 [00:00<00:01, 3700.39it/s] 43%|████▎     | 2691/6253 [00:00<00:00, 3726.82it/s] 49%|████▉     | 3067/6253 [00:00<00:00, 3729.98it/s] 55%|█████▌    | 3463/6253 [00:00<00:00, 3793.00it/s] 61%|██████▏   | 3843/6253 [00:01<00:00, 3683.00it/s] 68%|██████▊   | 4231/6253 [00:01<00:00, 3736.64it/s] 74%|███████▎  | 4606/6253 [00:01<00:00, 3724.37it/s] 80%|███████▉  | 4979/6253 [00:01<00:00, 3710.08it/s] 86%|████████▌ | 5351/6253 [00:01<00:00, 3621.70it/s] 92%|█████████▏| 5757/6253 [00:01<00:00, 3746.22it/s] 98%|█████████▊| 6133/6253 [00:01<00:00, 3739.83it/s]100%|██████████| 6253/6253 [00:01<00:00, 3738.80it/s]
+  0%|          | 0/7978 [00:00<?, ?it/s]  4%|▍         | 336/7978 [00:00<00:02, 3344.68it/s]  9%|▉         | 702/7978 [00:00<00:02, 3526.24it/s] 15%|█▍        | 1176/7978 [00:00<00:01, 4077.50it/s] 20%|█▉        | 1584/7978 [00:00<00:01, 3939.71it/s] 26%|██▌       | 2066/7978 [00:00<00:01, 4247.89it/s] 32%|███▏      | 2539/7978 [00:00<00:01, 4402.50it/s] 37%|███▋      | 2981/7978 [00:00<00:01, 4257.94it/s] 43%|████▎     | 3439/7978 [00:00<00:01, 4353.37it/s] 49%|████▊     | 3876/7978 [00:00<00:00, 4175.82it/s] 54%|█████▍    | 4296/7978 [00:01<00:00, 4127.25it/s] 60%|█████▉    | 4762/7978 [00:01<00:00, 4282.95it/s] 65%|██████▌   | 5192/7978 [00:01<00:00, 4198.25it/s] 70%|███████   | 5614/7978 [00:01<00:00, 4150.67it/s] 76%|███████▌  | 6030/7978 [00:01<00:00, 4076.24it/s] 81%|████████  | 6439/7978 [00:01<00:00, 3891.02it/s] 86%|████████▌ | 6830/7978 [00:01<00:00, 3425.15it/s] 90%|█████████ | 7183/7978 [00:01<00:00, 2893.83it/s] 94%|█████████▍| 7491/7978 [00:02<00:00, 2701.55it/s] 97%|█████████▋| 7774/7978 [00:02<00:00, 2571.93it/s]100%|██████████| 7978/7978 [00:02<00:00, 3578.49it/s]
+2026-05-07 20:05:41.469 | INFO     | __main__:<module>:243 - ***** Running training *****
+2026-05-07 20:05:41.469 | INFO     | __main__:<module>:244 -   Num examples = 34113
+2026-05-07 20:05:41.469 | INFO     | __main__:<module>:245 -   Num Epochs = 5
+2026-05-07 20:05:41.469 | INFO     | __main__:<module>:246 -   Instantaneous batch size per device = 8
+2026-05-07 20:05:41.469 | INFO     | __main__:<module>:247 -   Total train batch size (w. parallel, distributed & accumulation) = 64
+2026-05-07 20:05:41.469 | INFO     | __main__:<module>:248 -   Gradient Accumulation steps = 8
+2026-05-07 20:05:41.469 | INFO     | __main__:<module>:249 -   Total optimization steps = 2670
+  0%|          | 0/2670 [00:00<?, ?it/s]/root/miniconda3/envs/fiup/lib/python3.10/site-packages/transformers/tokenization_utils_base.py:2356: UserWarning: `max_length` is ignored when `padding`=`True` and there is no truncation strategy. To pad to max length, use `padding='max_length'`.
+  warnings.warn(
+  0%|          | 1/2670 [00:00<20:30,  2.17it/s]  0%|          | 2/2670 [00:01<32:01,  1.39it/s]  0%|          | 3/2670 [00:02<35:48,  1.24it/s]  0%|          | 4/2670 [00:03<37:38,  1.18it/s]  0%|          | 5/2670 [00:04<38:19,  1.16it/s]  0%|          | 6/2670 [00:04<38:58,  1.14it/s]  0%|          | 7/2670 [00:05<39:04,  1.14it/s]  0%|          | 8/2670 [00:06<38:59,  1.14it/s]  0%|          | 9/2670 [00:07<39:09,  1.13it/s]  0%|          | 10/2670 [00:08<39:12,  1.13it/s]  0%|          | 11/2670 [00:09<39:26,  1.12it/s]  0%|          | 12/2670 [00:10<39:29,  1.12it/s]  0%|          | 13/2670 [00:11<39:16,  1.13it/s]  1%|          | 14/2670 [00:12<39:11,  1.13it/s]  1%|          | 15/2670 [00:12<39:04,  1.13it/s]  1%|          | 16/2670 [00:13<39:08,  1.13it/s]  1%|          | 17/2670 [00:14<39:26,  1.12it/s]  1%|          | 18/2670 [00:15<39:46,  1.11it/s]  1%|          | 19/2670 [00:16<39:50,  1.11it/s]  1%|          | 20/2670 [00:17<40:01,  1.10it/s]  1%|          | 21/2670 [00:18<40:01,  1.10it/s]  1%|          | 22/2670 [00:19<39:53,  1.11it/s]  1%|          | 23/2670 [00:20<39:36,  1.11it/s]  1%|          | 24/2670 [00:21<39:20,  1.12it/s]  1%|          | 25/2670 [00:21<39:18,  1.12it/s]  1%|          | 26/2670 [00:22<39:04,  1.13it/s]  1%|          | 27/2670 [00:23<39:18,  1.12it/s]  1%|          | 28/2670 [00:24<39:12,  1.12it/s]  1%|          | 29/2670 [00:25<39:07,  1.13it/s]  1%|          | 30/2670 [00:26<39:17,  1.12it/s]  1%|          | 31/2670 [00:27<39:26,  1.12it/s]  1%|          | 32/2670 [00:28<39:16,  1.12it/s]  1%|          | 33/2670 [00:29<39:19,  1.12it/s]  1%|▏         | 34/2670 [00:29<39:20,  1.12it/s]  1%|▏         | 35/2670 [00:30<39:27,  1.11it/s]  1%|▏         | 36/2670 [00:31<39:21,  1.12it/s]  1%|▏         | 37/2670 [00:32<39:09,  1.12it/s]  1%|▏         | 38/2670 [00:33<39:14,  1.12it/s]  1%|▏         | 39/2670 [00:34<39:30,  1.11it/s]  1%|▏         | 40/2670 [00:35<39:51,  1.10it/s]  2%|▏         | 41/2670 [00:36<39:56,  1.10it/s]  2%|▏         | 42/2670 [00:37<40:10,  1.09it/s]  2%|▏         | 43/2670 [00:38<40:19,  1.09it/s]  2%|▏         | 44/2670 [00:39<40:17,  1.09it/s]  2%|▏         | 45/2670 [00:40<40:11,  1.09it/s]  2%|▏         | 46/2670 [00:40<40:04,  1.09it/s]  2%|▏         | 47/2670 [00:41<39:57,  1.09it/s]  2%|▏         | 48/2670 [00:42<40:00,  1.09it/s]  2%|▏         | 49/2670 [00:43<39:54,  1.09it/s]  2%|▏         | 50/2670 [00:44<39:41,  1.10it/s]  2%|▏         | 51/2670 [00:45<39:39,  1.10it/s]  2%|▏         | 52/2670 [00:46<39:34,  1.10it/s]  2%|▏         | 53/2670 [00:47<39:36,  1.10it/s]  2%|▏         | 54/2670 [00:48<39:36,  1.10it/s]  2%|▏         | 55/2670 [00:49<39:33,  1.10it/s]  2%|▏         | 56/2670 [00:50<39:23,  1.11it/s]  2%|▏         | 57/2670 [00:50<39:24,  1.11it/s]  2%|▏         | 58/2670 [00:51<39:28,  1.10it/s]  2%|▏         | 59/2670 [00:52<39:34,  1.10it/s]  2%|▏         | 60/2670 [00:53<39:36,  1.10it/s]  2%|▏         | 61/2670 [00:54<39:43,  1.09it/s]  2%|▏         | 62/2670 [00:55<39:42,  1.09it/s]  2%|▏         | 63/2670 [00:56<39:23,  1.10it/s]  2%|▏         | 64/2670 [00:57<39:12,  1.11it/s]  2%|▏         | 65/2670 [00:58<39:05,  1.11it/s]  2%|▏         | 66/2670 [00:59<39:10,  1.11it/s]  3%|▎         | 67/2670 [00:59<39:26,  1.10it/s]  3%|▎         | 68/2670 [01:00<39:25,  1.10it/s]  3%|▎         | 69/2670 [01:01<39:26,  1.10it/s]  3%|▎         | 70/2670 [01:02<39:27,  1.10it/s]  3%|▎         | 71/2670 [01:03<39:08,  1.11it/s]  3%|▎         | 72/2670 [01:04<39:07,  1.11it/s]  3%|▎         | 73/2670 [01:05<38:50,  1.11it/s]  3%|▎         | 74/2670 [01:06<38:51,  1.11it/s]  3%|▎         | 75/2670 [01:07<38:45,  1.12it/s]  3%|▎         | 76/2670 [01:08<38:35,  1.12it/s]  3%|▎         | 77/2670 [01:08<38:29,  1.12it/s]  3%|▎         | 78/2670 [01:09<38:28,  1.12it/s]  3%|▎         | 79/2670 [01:10<38:30,  1.12it/s]  3%|▎         | 80/2670 [01:11<38:33,  1.12it/s]  3%|▎         | 81/2670 [01:12<38:25,  1.12it/s]  3%|▎         | 82/2670 [01:13<38:19,  1.13it/s]  3%|▎         | 83/2670 [01:14<38:20,  1.12it/s]  3%|▎         | 84/2670 [01:15<38:21,  1.12it/s]  3%|▎         | 85/2670 [01:16<38:31,  1.12it/s]  3%|▎         | 86/2670 [01:17<38:51,  1.11it/s]  3%|▎         | 87/2670 [01:17<38:57,  1.11it/s]  3%|▎         | 88/2670 [01:18<39:02,  1.10it/s]  3%|▎         | 89/2670 [01:19<39:15,  1.10it/s]  3%|▎         | 90/2670 [01:20<39:14,  1.10it/s]  3%|▎         | 91/2670 [01:21<38:59,  1.10it/s]  3%|▎         | 92/2670 [01:22<38:54,  1.10it/s]  3%|▎         | 93/2670 [01:23<38:46,  1.11it/s]  4%|▎         | 94/2670 [01:24<38:53,  1.10it/s]  4%|▎         | 95/2670 [01:25<39:03,  1.10it/s]  4%|▎         | 96/2670 [01:26<39:18,  1.09it/s]  4%|▎         | 97/2670 [01:27<39:29,  1.09it/s]  4%|▎         | 98/2670 [01:27<39:27,  1.09it/s]  4%|▎         | 99/2670 [01:28<39:32,  1.08it/s]  4%|▎         | 100/2670 [01:29<39:28,  1.09it/s]  4%|▍         | 101/2670 [01:30<39:28,  1.08it/s]  4%|▍         | 102/2670 [01:31<39:22,  1.09it/s]  4%|▍         | 103/2670 [01:32<39:13,  1.09it/s]  4%|▍         | 104/2670 [01:33<39:14,  1.09it/s]  4%|▍         | 105/2670 [01:34<39:14,  1.09it/s]  4%|▍         | 106/2670 [01:35<39:03,  1.09it/s]  4%|▍         | 107/2670 [01:36<38:54,  1.10it/s]  4%|▍         | 108/2670 [01:37<39:01,  1.09it/s]  4%|▍         | 109/2670 [01:38<39:02,  1.09it/s]  4%|▍         | 110/2670 [01:38<39:09,  1.09it/s]  4%|▍         | 111/2670 [01:39<39:11,  1.09it/s]  4%|▍         | 112/2670 [01:40<39:10,  1.09it/s]  4%|▍         | 113/2670 [01:41<39:04,  1.09it/s]  4%|▍         | 114/2670 [01:42<39:01,  1.09it/s]  4%|▍         | 115/2670 [01:43<38:57,  1.09it/s]  4%|▍         | 116/2670 [01:44<38:50,  1.10it/s]  4%|▍         | 117/2670 [01:45<38:51,  1.09it/s]  4%|▍         | 118/2670 [01:46<38:49,  1.10it/s]  4%|▍         | 119/2670 [01:47<38:34,  1.10it/s]  4%|▍         | 120/2670 [01:48<38:14,  1.11it/s]  5%|▍         | 121/2670 [01:48<38:01,  1.12it/s]  5%|▍         | 122/2670 [01:49<37:49,  1.12it/s]  5%|▍         | 123/2670 [01:50<37:42,  1.13it/s]  5%|▍         | 124/2670 [01:51<37:46,  1.12it/s]  5%|▍         | 125/2670 [01:52<37:54,  1.12it/s]  5%|▍         | 126/2670 [01:53<38:05,  1.11it/s]  5%|▍         | 127/2670 [01:54<38:23,  1.10it/s]  5%|▍         | 128/2670 [01:55<38:23,  1.10it/s]  5%|▍         | 129/2670 [01:56<38:18,  1.11it/s]  5%|▍         | 130/2670 [01:57<38:02,  1.11it/s]  5%|▍         | 131/2670 [01:57<37:49,  1.12it/s]  5%|▍         | 132/2670 [01:58<37:39,  1.12it/s]  5%|▍         | 133/2670 [01:59<37:38,  1.12it/s]  5%|▌         | 134/2670 [02:00<37:36,  1.12it/s]  5%|▌         | 135/2670 [02:01<37:35,  1.12it/s]  5%|▌         | 136/2670 [02:02<37:36,  1.12it/s]  5%|▌         | 137/2670 [02:03<37:34,  1.12it/s]  5%|▌         | 138/2670 [02:04<37:38,  1.12it/s]  5%|▌         | 139/2670 [02:05<37:40,  1.12it/s]  5%|▌         | 140/2670 [02:05<37:50,  1.11it/s]  5%|▌         | 141/2670 [02:06<37:56,  1.11it/s]  5%|▌         | 142/2670 [02:07<38:05,  1.11it/s]  5%|▌         | 143/2670 [02:08<38:08,  1.10it/s]  5%|▌         | 144/2670 [02:09<38:13,  1.10it/s]  5%|▌         | 145/2670 [02:10<38:25,  1.10it/s]  5%|▌         | 146/2670 [02:11<38:22,  1.10it/s]  6%|▌         | 147/2670 [02:12<38:21,  1.10it/s]  6%|▌         | 148/2670 [02:13<38:21,  1.10it/s]  6%|▌         | 149/2670 [02:14<38:19,  1.10it/s]  6%|▌         | 150/2670 [02:15<38:17,  1.10it/s]  6%|▌         | 151/2670 [02:16<38:19,  1.10it/s]  6%|▌         | 152/2670 [02:16<38:07,  1.10it/s]  6%|▌         | 153/2670 [02:17<37:52,  1.11it/s]  6%|▌         | 154/2670 [02:18<37:47,  1.11it/s]  6%|▌         | 155/2670 [02:19<37:45,  1.11it/s]  6%|▌         | 156/2670 [02:20<37:57,  1.10it/s]  6%|▌         | 157/2670 [02:21<38:09,  1.10it/s]  6%|▌         | 158/2670 [02:22<38:14,  1.09it/s]  6%|▌         | 159/2670 [02:23<38:07,  1.10it/s]  6%|▌         | 160/2670 [02:24<37:59,  1.10it/s]  6%|▌         | 161/2670 [02:25<37:58,  1.10it/s]  6%|▌         | 162/2670 [02:25<37:59,  1.10it/s]  6%|▌         | 163/2670 [02:26<37:59,  1.10it/s]  6%|▌         | 164/2670 [02:27<38:00,  1.10it/s]  6%|▌         | 165/2670 [02:28<37:58,  1.10it/s]  6%|▌         | 166/2670 [02:29<37:52,  1.10it/s]  6%|▋         | 167/2670 [02:30<37:36,  1.11it/s]  6%|▋         | 168/2670 [02:31<37:48,  1.10it/s]  6%|▋         | 169/2670 [02:32<37:53,  1.10it/s]  6%|▋         | 170/2670 [02:33<37:55,  1.10it/s]  6%|▋         | 171/2670 [02:34<37:55,  1.10it/s]  6%|▋         | 172/2670 [02:35<38:02,  1.09it/s]  6%|▋         | 173/2670 [02:35<38:06,  1.09it/s]  7%|▋         | 174/2670 [02:36<38:10,  1.09it/s]  7%|▋         | 175/2670 [02:37<37:57,  1.10it/s]  7%|▋         | 176/2670 [02:38<37:42,  1.10it/s]  7%|▋         | 177/2670 [02:39<37:27,  1.11it/s]  7%|▋         | 178/2670 [02:40<37:09,  1.12it/s]  7%|▋         | 179/2670 [02:41<37:11,  1.12it/s]  7%|▋         | 180/2670 [02:42<37:26,  1.11it/s]  7%|▋         | 181/2670 [02:43<37:33,  1.10it/s]  7%|▋         | 182/2670 [02:44<37:46,  1.10it/s]  7%|▋         | 183/2670 [02:45<37:50,  1.10it/s]  7%|▋         | 184/2670 [02:45<38:01,  1.09it/s]  7%|▋         | 185/2670 [02:46<37:59,  1.09it/s]  7%|▋         | 186/2670 [02:47<37:35,  1.10it/s]  7%|▋         | 187/2670 [02:48<37:30,  1.10it/s]  7%|▋         | 188/2670 [02:49<37:10,  1.11it/s]  7%|▋         | 189/2670 [02:50<37:12,  1.11it/s]  7%|▋         | 190/2670 [02:51<37:19,  1.11it/s]  7%|▋         | 191/2670 [02:52<37:22,  1.11it/s]  7%|▋         | 192/2670 [02:53<37:23,  1.10it/s]  7%|▋         | 193/2670 [02:54<37:30,  1.10it/s]  7%|▋         | 194/2670 [02:55<37:30,  1.10it/s]  7%|▋         | 195/2670 [02:55<37:17,  1.11it/s]  7%|▋         | 196/2670 [02:56<37:03,  1.11it/s]  7%|▋         | 197/2670 [02:57<37:08,  1.11it/s]  7%|▋         | 198/2670 [02:58<37:20,  1.10it/s]  7%|▋         | 199/2670 [02:59<37:27,  1.10it/s]  7%|▋         | 200/2670 [03:00<37:27,  1.10it/s]  8%|▊         | 201/2670 [03:01<37:31,  1.10it/s]  8%|▊         | 202/2670 [03:02<37:32,  1.10it/s]  8%|▊         | 203/2670 [03:03<37:40,  1.09it/s]  8%|▊         | 204/2670 [03:04<38:11,  1.08it/s]  8%|▊         | 205/2670 [03:05<38:11,  1.08it/s]  8%|▊         | 206/2670 [03:06<38:24,  1.07it/s]  8%|▊         | 207/2670 [03:06<38:15,  1.07it/s]  8%|▊         | 208/2670 [03:07<38:31,  1.07it/s]  8%|▊         | 209/2670 [03:08<38:36,  1.06it/s]  8%|▊         | 210/2670 [03:09<38:24,  1.07it/s]  8%|▊         | 211/2670 [03:10<37:56,  1.08it/s]  8%|▊         | 212/2670 [03:11<37:33,  1.09it/s]  8%|▊         | 213/2670 [03:12<37:14,  1.10it/s]  8%|▊         | 214/2670 [03:13<37:08,  1.10it/s]  8%|▊         | 215/2670 [03:14<37:09,  1.10it/s]  8%|▊         | 216/2670 [03:15<36:56,  1.11it/s]  8%|▊         | 217/2670 [03:16<37:03,  1.10it/s]  8%|▊         | 218/2670 [03:17<37:05,  1.10it/s]  8%|▊         | 219/2670 [03:17<37:10,  1.10it/s]  8%|▊         | 220/2670 [03:18<37:06,  1.10it/s]  8%|▊         | 221/2670 [03:19<37:12,  1.10it/s]  8%|▊         | 222/2670 [03:20<37:20,  1.09it/s]  8%|▊         | 223/2670 [03:21<37:37,  1.08it/s]  8%|▊         | 224/2670 [03:22<37:52,  1.08it/s]  8%|▊         | 225/2670 [03:23<37:52,  1.08it/s]  8%|▊         | 226/2670 [03:24<37:57,  1.07it/s]  9%|▊         | 227/2670 [03:25<38:12,  1.07it/s]  9%|▊         | 228/2670 [03:26<38:16,  1.06it/s]  9%|▊         | 229/2670 [03:27<38:04,  1.07it/s]  9%|▊         | 230/2670 [03:28<38:03,  1.07it/s]  9%|▊         | 231/2670 [03:29<38:06,  1.07it/s]  9%|▊         | 232/2670 [03:30<38:15,  1.06it/s]  9%|▊         | 233/2670 [03:30<37:44,  1.08it/s]  9%|▉         | 234/2670 [03:31<37:24,  1.09it/s]  9%|▉         | 235/2670 [03:32<36:58,  1.10it/s]  9%|▉         | 236/2670 [03:33<36:43,  1.10it/s]  9%|▉         | 237/2670 [03:34<36:39,  1.11it/s]  9%|▉         | 238/2670 [03:35<36:40,  1.11it/s]  9%|▉         | 239/2670 [03:36<36:57,  1.10it/s]  9%|▉         | 240/2670 [03:37<36:59,  1.09it/s]  9%|▉         | 241/2670 [03:38<37:04,  1.09it/s]  9%|▉         | 242/2670 [03:39<36:58,  1.09it/s]  9%|▉         | 243/2670 [03:40<37:05,  1.09it/s]  9%|▉         | 244/2670 [03:40<37:07,  1.09it/s]  9%|▉         | 245/2670 [03:41<36:59,  1.09it/s]  9%|▉         | 246/2670 [03:42<37:03,  1.09it/s]  9%|▉         | 247/2670 [03:43<37:00,  1.09it/s]  9%|▉         | 248/2670 [03:44<37:03,  1.09it/s]  9%|▉         | 249/2670 [03:45<37:05,  1.09it/s]  9%|▉         | 250/2670 [03:46<37:30,  1.08it/s]  9%|▉         | 251/2670 [03:47<37:32,  1.07it/s]  9%|▉         | 252/2670 [03:48<37:46,  1.07it/s]  9%|▉         | 253/2670 [03:49<37:43,  1.07it/s] 10%|▉         | 254/2670 [03:50<37:49,  1.06it/s] 10%|▉         | 255/2670 [03:51<37:52,  1.06it/s] 10%|▉         | 256/2670 [03:52<37:39,  1.07it/s] 10%|▉         | 257/2670 [03:53<37:33,  1.07it/s] 10%|▉         | 258/2670 [03:54<37:29,  1.07it/s] 10%|▉         | 259/2670 [03:54<37:14,  1.08it/s] 10%|▉         | 260/2670 [03:55<37:06,  1.08it/s] 10%|▉         | 261/2670 [03:56<36:55,  1.09it/s] 10%|▉         | 262/2670 [03:57<36:49,  1.09it/s] 10%|▉         | 263/2670 [03:58<36:39,  1.09it/s] 10%|▉         | 264/2670 [03:59<36:19,  1.10it/s] 10%|▉         | 265/2670 [04:00<36:13,  1.11it/s] 10%|▉         | 266/2670 [04:01<36:24,  1.10it/s] 10%|█         | 267/2670 [04:02<36:28,  1.10it/s] 10%|█         | 268/2670 [04:03<36:29,  1.10it/s] 10%|█         | 269/2670 [04:04<36:32,  1.09it/s] 10%|█         | 270/2670 [04:04<36:37,  1.09it/s] 10%|█         | 271/2670 [04:05<36:26,  1.10it/s] 10%|█         | 272/2670 [04:06<36:17,  1.10it/s] 10%|█         | 273/2670 [04:07<36:19,  1.10it/s] 10%|█         | 274/2670 [04:08<36:25,  1.10it/s] 10%|█         | 275/2670 [04:09<36:45,  1.09it/s] 10%|█         | 276/2670 [04:10<36:46,  1.08it/s] 10%|█         | 277/2670 [04:11<36:44,  1.09it/s] 10%|█         | 278/2670 [04:12<36:33,  1.09it/s]

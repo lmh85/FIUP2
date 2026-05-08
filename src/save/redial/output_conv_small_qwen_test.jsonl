@@ -1,0 +1,320 @@
+{"pred": "System: I like <movie>", "label": "System: You should watch <movie>"}
+{"pred": "System: I have not seen that one. I also recommend <movie>", "label": "System: Yes <movie> is very funny and so is <movie>"}
+{"pred": "System: I also liked them.", "label": "System: yes you will enjoy them"}
+{"pred": "System: I also like <movie>", "label": "System: yes <movie>"}
+{"pred": "System: I hope you have a good one.", "label": "System: and also <movie>"}
+{"pred": "System: you are welcome.", "label": "System: you are welcome and also <movie>"}
+{"pred": "System: What kind of movies are you looking for?", "label": "System: What kind of movies do you like?"}
+{"pred": "System: Have you seen <movie>?", "label": "System: Oh, you like scary movies? I recently watched <movie>"}
+{"pred": "System: I have not seen <movie>", "label": "System: It was really good for a new \"scary movie\""}
+{"pred": "System: I liked <movie>", "label": "System: I heard that <movie> is good. It is still in theaters though."}
+{"pred": "System: <movie> is a good one.", "label": "System: Me, too! It was really creepy, but I thought it was good!"}
+{"pred": "System: Yes, I think that is a good one of the same.", "label": "System: I'm not sure if I saw that one, I'll have to check into it. Sounds familiar, but not sure. Thank you for your suggestions!"}
+{"pred": "System: You are welcome.", "label": "System: Sure! I like comedies a lot. I like movies like <movie> and <movie>, but I also like <movie> and <movie>."}
+{"pred": "System: You're welcome.", "label": "System: No problem! Thank you, too! :)"}
+{"pred": "System: What about <movie>", "label": "System: Did you watch <movie>? Or <movie>? i really liked it"}
+{"pred": "System: Have you seen <movie>?", "label": "System: But You already know what you want to watch You should tell me what kind of movies you like Did you watch <movie>? Do you like scary movies? Did you watch <movie>?"}
+{"pred": "System: I think you will have a good one. I hope you enjoy it.", "label": "System: Yes i think so i hope i have helped good bye"}
+{"pred": "System: I can recommend <movie>", "label": "System: Have you seen <movie>"}
+{"pred": "System: <movie> was a good one", "label": "System: Do you like scary Have you seen <movie>"}
+{"pred": "System: I have not seen <movie>", "label": "System: Or <movie>"}
+{"pred": "System: Bye", "label": "System: If you like superhero <movie> is also a very good one Goodbye"}
+{"pred": "System: I have seen <movie>", "label": "System: <movie>"}
+{"pred": "System: I have seen <movie>", "label": "System: those are good movies as well"}
+{"pred": "System: <movie> is a good one", "label": "System: <movie> was another good xmen movie okay thanks!"}
+{"pred": "System: Have you seen <movie>?", "label": "System: did you watch <movie>"}
+{"pred": "System: <movie> is a good one", "label": "System: So, did you watch <movie>?"}
+{"pred": "System: I have not seen The new <movie>", "label": "System: And <movie>?"}
+{"pred": "System: I also like the new <movie>", "label": "System: Yes i have, that's why i told you"}
+{"pred": "System: I also like the <movie>", "label": "System: and did you watch <movie>? That is very scary"}
+{"pred": "System: I hope you enjoy the suggestions bye", "label": "System: i hope i have helped bye good bye"}
+{"pred": "System: Hi. What kind of movies do you like?", "label": "System: tell me what kind of movie do you like? Did you watch <movie>? And <movie>?"}
+{"pred": "System: <movie> was good", "label": "System: Did you watch <movie>?"}
+{"pred": "System: I also like <movie>", "label": "System: Ok, you should watch the new one Even though i would rather the old one And did you watch <movie>? i hope i have helped"}
+{"pred": "System: I hope you enjoy the suggestions bye", "label": "System: You should try them your welcome good bye"}
+{"pred": "System: Have you seen <movie>?", "label": "System: Did you watch <movie>?"}
+{"pred": "System: <movie> is a good one", "label": "System: and <movie>? Yes he is very funny Do you not like scary movies?"}
+{"pred": "System: I also like the <movie>", "label": "System: And did you watch <movie>? Hahaha you enjoy those kind of movies!! i hope i have helped"}
+{"pred": "System: You are welcome!", "label": "System: good bye"}
+{"pred": "System: I love <movie> and <movie>", "label": "System: Did you watch <movie>?"}
+{"pred": "System: I have seen <movie>", "label": "System: I can tell you to watch <movie> Yes it is really good"}
+{"pred": "System: <movie> was good", "label": "System: You can watch too if you want to <movie> But that is a scary one i would recommend you <movie>"}
+{"pred": "System: This are great suggestion.", "label": "System: And also <movie>"}
+{"pred": "System: Also also Spider.", "label": "System: Yes I hope i have helped Good bye Enjoy them"}
+{"pred": "System: Have you seen <movie>?", "label": "System: have you seen <movie>"}
+{"pred": "System: I have seen <movie> and <movie>", "label": "System: or the <movie> was a goid one ot"}
+{"pred": "System: I also like <movie>", "label": "System: if you like scary movies <movie> is pretty scary"}
+{"pred": "System: <movie> is a good one", "label": "System: My fav movie is <movie>"}
+{"pred": "System: <movie> is a good one", "label": "System: <movie> was good"}
+{"pred": "System: Bye", "label": "System: Ok"}
+{"pred": "System: Hi! What kind of movies do you like?", "label": "System: hi"}
+{"pred": "System: I have seen <movie>", "label": "System: <movie> is my fav"}
+{"pred": "System: <movie> was good", "label": "System: how about <movie>"}
+{"pred": "System: <movie> is a good one", "label": "System: its by rob Zombie"}
+{"pred": "System: I hope I have to check out", "label": "System: <movie>"}
+{"pred": "System:", "label": "System: you're the same person"}
+{"pred": "System: your your your same person Good bye.", "label": "System: lol"}
+{"pred": "System: Hi, what kind of movies do you like?", "label": "System: Are you looking for something older or newer?"}
+{"pred": "System: I think you will like <movie>", "label": "System: How about the The sixth Battalion?"}
+{"pred": "System: I think you are good bye", "label": "System: Yes that is the movie I suggest."}
+{"pred": "System: goodbye", "label": "System: Goodbye"}
+{"pred": "System: Hello, what kind of movies are you looking for?", "label": "System: Have you ever seen <movie>"}
+{"pred": "System: <movie> is a good one", "label": "System: Yes very much so! It is about paranormal activities but it was definitely scary"}
+{"pred": "System: <movie> is a good one", "label": "System: I wasn't a big fan of <movie> have you seen that at all?"}
+{"pred": "System: <movie> was a good one.", "label": "System: absolutely, enjoy!"}
+{"pred": "System: Hi, what kind of movies do you like?", "label": "System: Hi, I'm looking for a good docutmentary"}
+{"pred": "System: I'm good.", "label": "System: any suggestions?"}
+{"pred": "System: <movie> is a good movie", "label": "System: my apologies"}
+{"pred": "System: I also like <movie>", "label": "System: Have you seen <movie>"}
+{"pred": "System: I have not seen <movie> is a good one.", "label": "System: My favorite Adam Sandler movie is definitely <movie>"}
+{"pred": "System: You are welcome. Bye!", "label": "System: thank you, good bye"}
+{"pred": "System: I would recommend <movie>", "label": "System: I do! have you ever seen <movie>?"}
+{"pred": "System: <movie> is a great one.", "label": "System: I liked that one too!"}
+{"pred": "System: <movie> is a good one.", "label": "System: I loved that as well mainly because Johnny Depp is in it"}
+{"pred": "System: <movie> is a good movie.", "label": "System: Me too one of my favorites from him is <movie>"}
+{"pred": "System: <movie> is <movie>", "label": "System: It is very creepy and dark but full of suspense"}
+{"pred": "System: Yes, I hope you have a great day.", "label": "System: I own it! I actually have a poster still on my door from it, it was really good I love a good Steven King movie"}
+{"pred": "System: You're welcome. I hope I can help.", "label": "System: excellent! I hope you enjoy good bye"}
+{"pred": "System: Hi, what kind of movies do you like?", "label": "System: Are you looking for movies currently in theatres? I like <movie>."}
+{"pred": "System: I haven't seen <movie> but I haven' seen it.", "label": "System: If you like recent scary movies, I might suggest <movie>. I have not seen <movie> <movie> is a good suggestion for me"}
+{"pred": "System: I think that is a great one is <movie>. I think you will like <movie>", "label": "System: I enjoyed <movie> but have not seen <movie> or <movie>."}
+{"pred": "System: <movie> is a great one. I think that one is a comedy and <movie>", "label": "System: I like <movie>, the original British comedy."}
+{"pred": "System: You too.", "label": "System: Thanks, enjoy!"}
+{"pred": "System: Have you seen <movie>?", "label": "System: I have not seen <movie>"}
+{"pred": "System: <movie> was good too", "label": "System: Have you seen <movie>? I would recommend it."}
+{"pred": "System: You are welcome. Have a good day! Bye", "label": "System: I saw <movie>. I like <movie>"}
+{"pred": "System: You are welcome bye", "label": "System: Thanks!"}
+{"pred": "System: I liked <movie>", "label": "System: a classic that I recommend is the movie the graduate, the soudtrank I liked a lot 1967"}
+{"pred": "System: <movie> is a great one.", "label": "System: Tuesday 13, you like?"}
+{"pred": "System: <movie> is a good one.", "label": "System: scary movie is funny, I liked it a lot"}
+{"pred": "System: (2000), it's about the movie.", "label": "System: There are six movies, they are all fun"}
+{"pred": "System: I can help you find a movie.", "label": "System: How about the Sixth Sense? I know it is older but it was good?"}
+{"pred": "System: I also liked <movie>", "label": "System: I agree it was more intense then It(1988)"}
+{"pred": "System: It's a good one.", "label": "System: What kind of movie are you looking for now?"}
+{"pred": "System: <movie> is a good one.", "label": "System: Might I suggest you go back and watch the movie Sixth Sense since you cannot remember if you saw it?"}
+{"pred": "System: It is a good one of the movie.", "label": "System: I love Bruce Willis too and can watch the movie over and over."}
+{"pred": "System: Yes, I hope I could help with you.", "label": "System: Oh yes, one of my favorites. I hope you enjoy Sixth Sense (1999) even if you have seen it."}
+{"pred": "System: You're welcome.", "label": "System: Great. Good bye my friend."}
+{"pred": "System: I have seen <movie> but I have not seen  and <movie>", "label": "System: I have never seen either of those movies. do you like comedies like <movie> or something like <movie>."}
+{"pred": "System: It's a good one. I think you will like <movie>", "label": "System: Yes Adam Sandler has made so many great movies, I even like his newer ones like <movie> and <movie>."}
+{"pred": "System: It's a good one of the <movie> is a good cartoon.", "label": "System: I love the movie <movie> an all time favorite Is there anything else I could assist with today?"}
+{"pred": "System: It was a good one of the movie.", "label": "System: Thank you! Have a great day Good bye."}
+{"pred": "System: Hi! What kind of movies do you like?", "label": "System: hello!"}
+{"pred": "System: I have seen <movie> and <movie>", "label": "System: i loved that movie actually haha."}
+{"pred": "System: <movie> was good too", "label": "System: I wanted it in theaters and wow. I just wanted <movie> haha thats as scary as i can go"}
+{"pred": "System: <movie> is a good one.", "label": "System: <movie> is an awesome movie as well. I love boxing movies"}
+{"pred": "System: You are helping me too! Have a good day!", "label": "System: Bye!"}
+{"pred": "System: I have seen <movie> yet. I would suggest <movie>", "label": "System: I could recommend <movie>."}
+{"pred": "System: <movie> is a good one.", "label": "System: I also enjoy classic horror movies like <movie> and <movie>"}
+{"pred": "System: <movie> is a good one", "label": "System: I love <movie> and <movie>. Yes they are some classic scary movies. I haven't watched it yet myself but I have heard great things about <movie>."}
+{"pred": "System: Bye", "label": "System: You're very welcome have a great day. Good bye"}
+{"pred": "System: <movie> is a good one", "label": "System: have you ever seen <movie>? that's is very interesting and funny you should try them"}
+{"pred": "System: I haven't seen <movie>", "label": "System: i also would recommend you <movie> There are many of those movies any of them are really awesome"}
+{"pred": "System: I think I liked it. I hope you like <movie>", "label": "System: <movie> is one of the best if funny movies you are talking about Well, enjoy your evening good bye"}
+{"pred": "System: What kind of movies are you looking for today?", "label": "System: Tell what kind of movie would you like to watch? did you watch <movie>? i could recommend you <movie>"}
+{"pred": "System: <movie>", "label": "System: i could recommend you too <movie> There are many of those movies"}
+{"pred": "System: <movie> is a great one", "label": "System: Have you ever seen <movie>? Well, you should try them"}
+{"pred": "System: I also like <movie>", "label": "System: You should watch <movie> i hope i have helped you"}
+{"pred": "System: I hope I helped you enjoy them.", "label": "System: Have a good evening and enjoy those movies good bye"}
+{"pred": "System: Hi there. What kind of movies do you like?", "label": "System: I like old school horror movies like <movie> have you ever seen this one?"}
+{"pred": "System: <movie> is a classic", "label": "System: The second one <movie> is great too."}
+{"pred": "System: <movie> was pretty good.", "label": "System: I love that movie."}
+{"pred": "System: <movie> is a good one", "label": "System: There are more than two, <movie>, <movie>, and <movie>."}
+{"pred": "System: You too", "label": "System: I loved <movie> and I thought the new one <movie> was ok thank you, good bye."}
+{"pred": "System: Hi there! What kind of movies do you like?", "label": "System: Hi there. I would like to suggest some comedies you could watch, have you seen <movie>?"}
+{"pred": "System: I also like <movie>", "label": "System: It has Adam Sandler in it. I like so many of his movies like <movie> and <movie> and <movie>"}
+{"pred": "System: I haven't seen <movie> but I've seen  <movie>", "label": "System: I didn't think the <movie> movies were that great I always felt like the were super overrated."}
+{"pred": "System: <movie> is a good movie.", "label": "System: I've seen <movie> but I don't like it as much as his older movies."}
+{"pred": "System: You are welcome. Have a great day.", "label": "System: You're welcome. Have a great day, good bye."}
+{"pred": "System: Hi, what kind are you looking for?", "label": "System: Hello, there is a movie that I have always enjoyed and I'm not sure what you would call the genre but the movie is <movie> have you ever seen this one?"}
+{"pred": "System: <movie> is a good one", "label": "System: Well that one definitely isn't funny. How about <movie> or another classic <movie>"}
+{"pred": "System: I also like <movie> is a good one.", "label": "System: I like that movie too."}
+{"pred": "System: <movie> is a good one.", "label": "System: So funny and just ridiculous."}
+{"pred": "System: <movie> is a good one.", "label": "System: I really love Chris Farley's movies <movie> is an all time favorite"}
+{"pred": "System: You are welcome.", "label": "System: For sure you will definitely enjoy them and get a lot of laughs. Thank you, good bye/"}
+{"pred": "System: What kind of movies do you like?", "label": "System: Tell me what kind of movies would you like to watch? i just watched <movie>"}
+{"pred": "System: Have you seen <movie>?", "label": "System: I really enjoyed it! do you like marvel movies?"}
+{"pred": "System: <movie> is a good one.", "label": "System: As <movie>?"}
+{"pred": "System: <movie> is a good one.", "label": "System: do you like that kind of movies? what about <movie>?"}
+{"pred": "System: <movie> is a good one.", "label": "System: That's really good You should try those Yes! Batman has made a lot of good movies"}
+{"pred": "System: <movie> is a good movie.", "label": "System: Well, i hope i have helped Enjoy your evening Good bye"}
+{"pred": "System: I can suggest <movie>", "label": "System: Yeah its a bit dated for shure What kind of movie genres do you like"}
+{"pred": "System: <movie> is a good one", "label": "System: For me the best fantsy is <movie> Have you seen it"}
+{"pred": "System: I haven't seen <movie>.", "label": "System: Or <movie> very funny comedy"}
+{"pred": "System: I haven’ve seen The Hang Ups (2008, I will like the <movie>", "label": "System: definitely the movie <movie> Is for you!"}
+{"pred": "System: the movie is a great suggestion.", "label": "System: Great, anytime!"}
+{"pred": "System: Bye", "label": "System: Bye"}
+{"pred": "System: Hi! What kind of movies do you like?", "label": "System: Hi! Have you seen a good action movie lately?"}
+{"pred": "System: I have not seen <movie> and <movie> is a good one.", "label": "System: That is a great title. Loved it, If you have not seen it yet, I highly recommend <movie>"}
+{"pred": "System: I also like the <movie>", "label": "System: It is action packed with great fight scenes. They do say there is no bond like one between a man and his dog."}
+{"pred": "System: I hope you enjoy the movie.", "label": "System: I haven't seen <movie>"}
+{"pred": "System: Yes, I think he is a good one.", "label": "System: That is a great recommendation! I will have to check those out. If you're into shooting movies, you should watch <movie>"}
+{"pred": "System: <movie> is <movie> and <movie>", "label": "System: I have yet see that one either. I will definitely check it out. Thanks for the great suggestions. I have got to go now. I hope you have a wonderful day"}
+{"pred": "System: I haven't seen <movie> but I haven' but I've seen.", "label": "System: No I have never seen that one. I will have to check it out. Growing up I always like movies like <movie> and <movie>. As for newer movies I really enjoyed <movie>. It was riveting."}
+{"pred": "System: I also like <movie>.", "label": "System: I have not seen the remake."}
+{"pred": "System: Yes. I haven't seen that movie. I think you might like it.", "label": "System: No I have not seen that one either. I guess I have a few to look into. I really liked <movie> though."}
+{"pred": "System: It is a good one.", "label": "System: Well you have a wonderful evening I hope I helped."}
+{"pred": "System: You too have a great day!", "label": "System: Thank you, good bye."}
+{"pred": "System: Hi, I'm good. What kind of movies do you like?", "label": "System: Hi I am good How are you"}
+{"pred": "System: I am doing well. Have you seen <movie>?", "label": "System: What kinds of movies do you like? Do you like dramatic movies?"}
+{"pred": "System: I also like <movie>.", "label": "System: Do you like <movie>? You may like <movie>."}
+{"pred": "System: It's about a bit of the new film.", "label": "System: <movie> is about two slackers that witness a murder. It is hilarious! You might love <movie>!"}
+{"pred": "System: I think you will like <movie> is a good one.", "label": "System: That is full of action and comedy. The <movie> is a class too! Yes, I highly suggest <movie>!"}
+{"pred": "System: You are welcome.", "label": "System: You won't be disappointed. That sounds great. I am so glad I could help you find a great movie to watch. I wonder if you have seen any of the movies I suggested? Have you see <movie> or <movie>? Maybe you have seen <movie>? That is a good movie too. I think you need to agree you have seen one I suggested. :)"}
+{"pred": "System: I am good. Have you seen <movie>?", "label": "System: Do you like classic dramas like Casablanca, or would you prefer something more recent?"}
+{"pred": "System: I also like <movie>. I would also recommend <movie>", "label": "System: If you like <movie>, you might enjoy <movie> or <movie> <movie> is another favorite old movie of mine, though it doesn't have the same hard-boiled feel to it"}
+{"pred": "System: It's about a good one. I don't think that is a good drama.", "label": "System: In <movie> Humphrey Bogart's character clashes with mobsters in a Florida resort town, and falls in love with Lauren Bacall along the way"}
+{"pred": "System: Bye! Bye.", "label": "System: Have a good day!"}
+{"pred": "System: <movie> is a classic.", "label": "System: Hi I'm great thanks, how are you?"}
+{"pred": "System: I would recommend <movie>", "label": "System: <movie> ething About Mary is a great movie, very funny. Have you seen <movie>? I also like <movie> and <movie>"}
+{"pred": "System: It's about a girl who is a girl's a girl in a girl.", "label": "System: It has Drew Barrymore and Adam Sandler starring, it's a romantic comedy so you would like it"}
+{"pred": "System: Hi, I am doing well. Have you seen <movie>?", "label": "System: Hey good thanks and you?"}
+{"pred": "System: I'm great. What kind of movies do you like?", "label": "System: What kind of movies do you like? I love horrors!"}
+{"pred": "System: I also recommend <movie> and <movie>.", "label": "System: That's great my brother also likes those movies so I can recommend some for you"}
+{"pred": "System: I also recommend <movie>.", "label": "System: Have you seen <movie>"}
+{"pred": "System: I hope you enjoy it. Have you ever seen <movie>?", "label": "System: Also <movie> is a great film"}
+{"pred": "System: You are welcome.", "label": "System: Yeh Spiderman is a great movie"}
+{"pred": "System: Bye", "label": "System: No problem enjoy your movies, bye"}
+{"pred": "System: I am doing well. What kind of movies do you like?", "label": "System: I'm great thanks, What kind of movies do you like?"}
+{"pred": "System: Oh that was a great movie.", "label": "System: They are great movies, have you seen <movie>"}
+{"pred": "System: It's a gangster and a gangband gangster.", "label": "System: It's based on 1970's in New York"}
+{"pred": "System: <movie> is a good one.", "label": "System: Also <movie> is a film you might enjoy"}
+{"pred": "System: <movie> is <movie> and <movie>", "label": "System: No problem, enjoy"}
+{"pred": "System: I am doing well. What kind of movies do you like?", "label": "System: Good thanks, what kind of movies do you like?"}
+{"pred": "System: I love that movie. I also recommend <movie>", "label": "System: That's great it's a great movies. Have you seen <movie>"}
+{"pred": "System: I have not seen <movie>", "label": "System: I have't seen Jurassic Park"}
+{"pred": "System: It's about a movie.", "label": "System: Have you seen <movie>"}
+{"pred": "System: It's a good.", "label": "System: It is the best marvel film so far"}
+{"pred": "System: You're welcome. Have a great day!", "label": "System: No problem, enjoy and goodbye"}
+{"pred": "System: I am doing great. What kind of movies do you like?", "label": "System: I'm great thanks, what kind of movies do you like?"}
+{"pred": "System: Have you seen <movie>?", "label": "System: Awesome, have you tried the new <movie>"}
+{"pred": "System: <movie> is a good one.", "label": "System: Those are great movies"}
+{"pred": "System: It's a great movie.", "label": "System: Yeh it's a great film"}
+{"pred": "System: It's a good one. I think you will like it.", "label": "System: Yeh that's the one she is a great actress"}
+{"pred": "System: That's a lot. I wasn't even a lot", "label": "System: Have you seen <movie> it's a classic"}
+{"pred": "System: You are welcome.", "label": "System: No problem, enjoy and goodbye"}
+{"pred": "System: Hi, I would recommend <movie>", "label": "System: What kinds of movies have you liked before with this group of friends?"}
+{"pred": "System: I also recommend <movie>", "label": "System: Do your friends also like scary movies?"}
+{"pred": "System: I also like <movie>. I haven't seen that one.", "label": "System: Would <movie> be a good horror choice?"}
+{"pred": "System: It's a good one. I think you will like <movie>", "label": "System: I would also say <movie> could be a good film for a group of people. Funny and with action involved. Lots of super hero movies right now"}
+{"pred": "System: <movie> is a good one of the movie. I think it was a good movie.", "label": "System: We are a big fan of <movie> and <movie> in my house. A bit older like the two you mentioned and super funny. I just love Mel Brooks"}
+{"pred": "System: You're welcome!", "label": "System: Good luck! I hope your friends enjoy the choices"}
+{"pred": "System: I love romance, but I have seen <movie>", "label": "System: I love <movie>. Its an older fairy tale romance with Drew Barrmore <movie> is also a good action adventure romance."}
+{"pred": "System: <movie> is a good one.", "label": "System: What else would you like in the movie? comedy, fairy tales?"}
+{"pred": "System: It's a good one. I think of the <movie> is a good movie.", "label": "System: What movies outs die of the romance genre do you like?"}
+{"pred": "System: It is <movie> is a good one of the movie.", "label": "System: So <movie> is a crime movie with some romance"}
+{"pred": "System: I think you would be a good one of the movie.", "label": "System: Have you seen <movie>? Some romance and action"}
+{"pred": "System: You too. Have a good day. Bye.", "label": "System: Did you like the scifi aspect of <movie>? Have a nice day!"}
+{"pred": "System: Have you seen <movie>?", "label": "System: I am not sure that I know many musicals. I have never seen <movie>. I have seen <movie> as a child."}
+{"pred": "System: It's a good one. I love <movie>", "label": "System: I haven't seen that one either. If anything I am a horror fan all the way. I grew up watching <movie> and <movie>."}
+{"pred": "System: It's a great one of the movie. I hope you enjoy them!", "label": "System: I like that scared to the couch feeling, though sometimes I have to follow up my horror movies with a great comedy. Something like <movie>."}
+{"pred": "System: It's a good movie. I'm glad I helped you have a good day.", "label": "System: I love <movie>. <movie> and <movie> are 2 all time favorites."}
+{"pred": "System: You are welcome! Have a good movie!", "label": "System: Thank you too. You have a great day, good bye."}
+{"pred": "System: Have you seen <movie>?", "label": "System: There is a movie called <movie> and it is absolutely hilarious. Well <movie> is family friendly I could do better I am sure. How abut <movie> and <movie>"}
+{"pred": "System: <movie> is a great movie.", "label": "System: Well how about <movie>."}
+{"pred": "System: I hope you enjoy them.", "label": "System: I could also suggest <movie>."}
+{"pred": "System: <movie> is a good one of the best one.", "label": "System: or the newest one I believe is <movie>."}
+{"pred": "System: <movie> I hope you have a good night.", "label": "System: sounds good. You have a great day. Thank you and good bye."}
+{"pred": "System: Hi there! What kind of movies do you like?", "label": "System: Hi, I guess I could say yes from the ridiculous stack of movies :) you?"}
+{"pred": "System: I would recommend <movie> or <movie>", "label": "System: An oldy but a goody is <movie>. I prefer more actions and comedies, any recomendations?"}
+{"pred": "System: I would recommend <movie> with Bruce Willis.", "label": "System: I really enjoy movies like <movie> and <movie>. Recently we watched <movie> and it was great!"}
+{"pred": "System: <movie> is a good one.", "label": "System: I like Bruce Willis in a lot of movies, especially in <movie>"}
+{"pred": "System: It's a lot, Thanks.", "label": "System: I have not seen <movie>"}
+{"pred": "System: It is a classic. I have a great movie.", "label": "System: I will add it to the Netflix que. Thank you!"}
+{"pred": "System: It's done talking to the movie.", "label": "System: Have a great day! goodbye"}
+{"pred": "System: Have you seen <movie>?", "label": "System: Have you seen both of those movies?"}
+{"pred": "System: I also like <movie> or <movie>", "label": "System: Not as old but <movie> I would consider a semi classic."}
+{"pred": "System: <movie> is a good one.", "label": "System: It is comedic"}
+{"pred": "System: I also love it's a good one. I think I was a good.", "label": "System: Along the same lines as Airplane is <movie> which is a lesser known movie I was introduced to in a film class"}
+{"pred": "System: I think it is a good one of the movie.", "label": "System: If you liked <movie> for the music I would suggest <movie> And another good Gene Wilder film is <movie>!"}
+{"pred": "System: You are welcome.", "label": "System: Woudl you like any other suggestions?"}
+{"pred": "System: You are welcome.", "label": "System: Bye!"}
+{"pred": "System: Have you seen <movie>?", "label": "System: Have you seen <movie> this movie is action packed to the max. I can't wait to get to see <movie>."}
+{"pred": "System: I also recommend <movie>", "label": "System: Do you like Mark Wahlberg? He's in a great movie called <movie>, this movie is full of action and suspense. Edge of my seat the whole time."}
+{"pred": "System: I hope you have to see <movie>.", "label": "System: Oh for sure, it is a great movie and Mark Wahlberg is a stud. Have you ever seen <movie>?"}
+{"pred": "System: I think I would suggest <movie>", "label": "System: Oh you gotta into it. It's a great movie."}
+{"pred": "System: I hope he's a good movie. Have a great day.", "label": "System: I'm not sure, I would have to look into that. There is one he is in called <movie>. Kind of crazy scary movie."}
+{"pred": "System: You are welcome.", "label": "System: Thank you, good bye."}
+{"pred": "System: Hi, what kind of movies do you like?", "label": "System: Yes, what types of movies are you interested in?"}
+{"pred": "System: I haven't seen that one.", "label": "System: Have you seen <movie>? I thought that was a pretty funny movie"}
+{"pred": "System: I haven't seen <movie> but it is a good movie.", "label": "System: That movie is also pretty good! I would also recommend watching <movie> for romance, it is a very sweet and emotional movie. It is in an animated style."}
+{"pred": "System: I think that I will like <movie> is a good suggestions. I hope you enjoy the movie.", "label": "System: I'm glad you like them. Hope you have a great day!"}
+{"pred": "System: Hi! What kind of movies do you like?", "label": "System: hi"}
+{"pred": "System: What kind of movies do you like?", "label": "System: Dark night the rise Scarface"}
+{"pred": "System: I like <movie>", "label": "System: Likewise, Alpacino is great."}
+{"pred": "System: <movie> and <movie>", "label": "System: Yeah those are the best, especially Pulp fiction. Samuel Jackson made the movie great!"}
+{"pred": "System: Hi there! What kind of movies do you like?", "label": "System: Yes, Avengers is good"}
+{"pred": "System: I think he was a good one.", "label": "System: yeah those are great movies I love Napoleon dynamite"}
+{"pred": "System: Bye", "label": "System: no problem, bye"}
+{"pred": "System: What kind of movies do you like?", "label": "System: I like the movie Get out It really portrays how the majority of america really is"}
+{"pred": "System: <movie> is a good one", "label": "System: Ohh ok and I wonder why"}
+{"pred": "System: <movie> is a good one", "label": "System: indagerous> whats that?"}
+{"pred": "System: <movie> is a good one", "label": "System: mmhm it was nice talking to you, good bye"}
+{"pred": "System: <movie> is a good one of the <movie>", "label": "System: Hey, you guys are always bothering us, so you might as well"}
+{"pred": "System: ouly if i forget you", "label": "System: Not at all,"}
+{"pred": "System: You are welcome. Have a good day", "label": "System: Same here"}
+{"pred": "System: I'm good. Have you seen <movie>?", "label": "System: Great, how are you? Have you seen <movie>"}
+{"pred": "System: It's a good one.", "label": "System: It's awesome. Its a really funny murder mystery with Val Kilmer and RDJ"}
+{"pred": "System: I haven't seen that one.", "label": "System: For sure."}
+{"pred": "System: I hope you enjoy them!", "label": "System: Another great one."}
+{"pred": "System: Have a good day.", "label": "System: You too"}
+{"pred": "System: I would recommend <movie> and <movie>", "label": "System: I like drama too. I really like <movie>. Do you like that? <movie> was awesome. I highly recommend it! <movie> and <movie> are two of my favorite movies."}
+{"pred": "System: It's a good one.", "label": "System: Which once that I recommended would you like to watch? I hope we can talk again. ;) I would love to learn more about movies with you later on."}
+{"pred": "System: Yes, I think. I was a good one of the movie.", "label": "System: No I have not. Sounds great! I hope you have a great day & hope to talk to you soon.:) Goodbye."}
+{"pred": "System: What kind of movies do you like?", "label": "System: What kind of movies do you like?"}
+{"pred": "System: I love <movie> and <movie>", "label": "System: I really like <movie>"}
+{"pred": "System: Have you seen <movie>?", "label": "System: it was very good. and not too scary or gruesome for someone who doesn't normally watch them"}
+{"pred": "System: It's a good one.", "label": "System: great classic"}
+{"pred": "System: <movie> is a good one of the <movie>", "label": "System: <movie> is pretty creepy only a few jump scares <movie> was so good."}
+{"pred": "System: You are welcome. Bye!", "label": "System: same, bye"}
+{"pred": "System: I'm looking for a few. I can help you with a few movies.", "label": "System: <movie> is a great movie"}
+{"pred": "System: I also liked <movie>", "label": "System: I really love action movies"}
+{"pred": "System: <movie> is a good one", "label": "System: You may be interested in <movie>"}
+{"pred": "System: <movie> was good.", "label": "System: I have every x-men movie"}
+{"pred": "System: Yes I hope you enjoy it.", "label": "System: I love <movie>"}
+{"pred": "System: Yes, I hope I helped you enjoy it.", "label": "System: <movie> is the great"}
+{"pred": "System: It is a good one is a classic.", "label": "System: Have you seen <movie> That may be a great movie for an upcoming movie night"}
+{"pred": "System: You too! I hope you have a great day.", "label": "System: Yes you are welcome, I am most delighted to help"}
+{"pred": "System: Bye", "label": "System: Ta! Good Night"}
+{"pred": "System: I am looking for a movie. Have you seen <movie>?", "label": "System: I am looking for a comedy. I really like <movie>. Oh I see. What do you like?"}
+{"pred": "System: Have you ever seen <movie>?", "label": "System: Yes that is great. Would you like <movie>. It's old but pretty funny."}
+{"pred": "System: It is a good one.", "label": "System: I like <movie> too."}
+{"pred": "System: It's a good one of the movie.", "label": "System: Cool. Maybe I helped. Yes, I love that movie. Did o help you, or do you need more help?"}
+{"pred": "System: You are you.", "label": "System: Great. Goodbye."}
+{"pred": "System: I would recommend <movie>", "label": "System: Have you seen <movie>? That is a classic. I've never seen that."}
+{"pred": "System: I have not seen <movie>", "label": "System: Have you seen <movie>?"}
+{"pred": "System: I think. I haven't seen that one.", "label": "System: It is very good. Oh you have to see it. It's one of the best movies ever made. I hope I've helped you."}
+{"pred": "System: You are welcome. Have a great day.", "label": "System: I hope you have a good night. Goodbye."}
+{"pred": "System: I like <movie>", "label": "System: I did. It was great. What kind of movies do you like."}
+{"pred": "System: <movie> is a good one.", "label": "System: Ok, have you seen <movie>?"}
+{"pred": "System: <movie> is a good one.", "label": "System: Have you seen the <movie>? It is a classic. Also, <movie> is a classic. It's the best horror movie."}
+{"pred": "System: Yes. It is. I think it is a good one of the movie. I haven't seen <movie>", "label": "System: I think you would really like <movie>. Was I able to help you tonight?"}
+{"pred": "System: You are welcome.", "label": "System: Thanks. Goodbye."}
+{"pred": "System: Have you seen <movie>?", "label": "System: Great! What type of movies do you like?"}
+{"pred": "System: I haven't seen <movie> but I think I would like <movie>", "label": "System: I loved <movie> You might like <movie> which had Matthew Broderick and Reese Witherspoon."}
+{"pred": "System: You are very welcome. Have a good day!", "label": "System: I've never seen <movie>. Even though it's more 80s you might like <movie> if you liked <movie>. Yes, or <movie>. He would love that Ha!"}
+{"pred": "System: <movie> is a good one of the movie.", "label": "System: Yes!"}
+{"pred": "System: yes!", "label": "System: He probably would. How about <movie> or <movie>"}
+{"pred": "System: You're welcome.", "label": "System: Thank you!"}
+{"pred": "System: Hi there! What kind of movies do you like?", "label": "System: Hello, sure I will."}
+{"pred": "System: Have you seen <movie>?", "label": "System: Have you seen the new Avengers? <movie>"}
+{"pred": "System: I also recommend <movie>", "label": "System: You should for sure go and watch the <movie>. Also go and rewatch the <movie> It is a great movie! I would highly suggest it!"}
+{"pred": "System: I hope you have a great day!", "label": "System: Have you seeen <movie>?"}
+{"pred": "System: I haven't seen <movie>.", "label": "System: It's new in theaters now"}
+{"pred": "System: I'm looking for me to see. I am sure! I would recommend <movie>", "label": "System: Im fine thanks! yes i have its really great"}
+{"pred": "System: I am sure have seen <movie>", "label": "System: i really like <movie> Also"}
+{"pred": "System: I also like marvel movies.", "label": "System: <movie> or <movie> must see!"}
+{"pred": "System: <movie> is a good too.", "label": "System: Goodbye!"}
+{"pred": "System: I would recommend <movie>", "label": "System: Have you seen <movie>"}
+{"pred": "System: I also like <movie>", "label": "System: Thank you."}
+{"pred": "System: I like <movie>", "label": "System: tell me what kind of movies do you like?"}
+{"pred": "System: <movie> is a good one", "label": "System: i would recommend you <movie> it is very funny i also would recommend you <movie>"}
+{"pred": "System: <movie>", "label": "System: those are really funny, have you seen them? have you seen <movie>?"}
+{"pred": "System: it's a good one. I haven't seen <movie>", "label": "System: or <movie> it is a movie mady by Adan Sandle"}
+{"pred": "System: I think that was a good one.", "label": "System: it is pretty funny you know almost all the movie he has done are very funny"}
+{"pred": "System: It is very he is very silly he is pretty hilarious", "label": "System: hahahaa, those are old movies but if you see them again you laugh so much"}
+{"pred": "System: I don't think I hope you will like them.", "label": "System: i hope i have helped have a good evening"}
+{"pred": "System: and have a nice evening bye", "label": "System: enjoy your evening bye"}
+{"pred": "System: Hi! What kind of movies do you like?", "label": "System: Hello"}
+{"pred": "System: I can recommend <movie>", "label": "System: I can honestly say I have never seen <movie> i believe it does have Tom Cruise right?"}
+{"pred": "System: <movie> is a great one", "label": "System: I have never seen that one either."}

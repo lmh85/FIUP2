@@ -1,0 +1,33 @@
+nohup: ignoring input
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_processes` was set to a value of `1`
+	`--num_machines` was set to a value of `1`
+	`--mixed_precision` was set to a value of `'no'`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+2026-05-07 12:09:22.809 | INFO     | __main__:<module>:90 - {'seed': 42, 'output_dir': '/root/autodl-tmp/UniCRS-main/pre_trained_prompt_qwen', 'debug': False, 'dataset': 'redial', 'num_workers': 0, 'max_length': 200, 'prompt_max_length': 200, 'entity_max_length': 32, 'tokenizer': '/root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct', 'text_tokenizer': 'roberta-base', 'model': '/root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct', 'text_encoder': 'roberta-base', 'num_bases': 8, 'num_train_epochs': 5, 'max_train_steps': None, 'per_device_train_batch_size': 1, 'per_device_eval_batch_size': 1, 'gradient_accumulation_steps': 64, 'learning_rate': 0.0005, 'weight_decay': 0.01, 'max_grad_norm': None, 'num_warmup_steps': 1389, 'fp16': True, 'use_wandb': False, 'entity': None, 'project': None, 'name': None, 'log_all': False}
+2026-05-07 12:09:22.810 | INFO     | __main__:<module>:91 - Distributed environment: NO
+Num processes: 1
+Process index: 0
+Local process index: 0
+Device: cuda
+
+Mixed precision type: fp16
+
+Offline mode: forcing local_files_only=True
+Traceback (most recent call last):
+  File "/root/autodl-tmp/FIUP/src/train_pre.py", line 128, in <module>
+    tokenizer = AutoTokenizer.from_pretrained(args.tokenizer, trust_remote_code=True)
+  File "/root/miniconda3/envs/fiup/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py", line 699, in from_pretrained
+    raise ValueError(
+ValueError: Tokenizer class Qwen2Tokenizer does not exist or is not currently imported.
+Traceback (most recent call last):
+  File "/root/miniconda3/envs/fiup/bin/accelerate", line 6, in <module>
+    sys.exit(main())
+  File "/root/miniconda3/envs/fiup/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+  File "/root/miniconda3/envs/fiup/lib/python3.10/site-packages/accelerate/commands/launch.py", line 1405, in launch_command
+    simple_launcher(args)
+  File "/root/miniconda3/envs/fiup/lib/python3.10/site-packages/accelerate/commands/launch.py", line 993, in simple_launcher
+    raise subprocess.CalledProcessError(returncode=process.returncode, cmd=cmd)
+subprocess.CalledProcessError: Command '['/root/miniconda3/envs/fiup/bin/python3.10', 'train_pre.py', '--dataset', 'redial', '--tokenizer', '/root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct', '--model', '/root/autodl-tmp/models/Qwen/Qwen2___5-7B-Instruct', '--text_tokenizer', 'roberta-base', '--text_encoder', 'roberta-base', '--num_train_epochs', '5', '--per_device_train_batch_size', '1', '--per_device_eval_batch_size', '1', '--gradient_accumulation_steps', '64', '--num_warmup_steps', '1389', '--max_length', '200', '--prompt_max_length', '200', '--entity_max_length', '32', '--learning_rate', '5e-4', '--fp16', '--output_dir', '/root/autodl-tmp/UniCRS-main/pre_trained_prompt_qwen']' returned non-zero exit status 1.
